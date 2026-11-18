@@ -1,0 +1,6 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Pract01.TestStatistics/Pract01.TestStatistics.csproj" />
+    <Project Path="src/Pract02.GeometricShapes/Pract02.GeometricShapes.csproj" />
+  </Folder>
+</Solution>
