@@ -3,5 +3,6 @@
     <Project Path="src/Pract01.TestStatistics/Pract01.TestStatistics.csproj" />
     <Project Path="src/Pract02.GeometricShapes/Pract02.GeometricShapes.csproj" />
     <Project Path="src/Pract03.ShoppingCart/Pract03.ShoppingCart.csproj" />
+    <Project Path="src/Pract04.PriceComparison/Pract04.PriceComparison.csproj" />
   </Folder>
 </Solution>
